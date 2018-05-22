@@ -90,7 +90,11 @@ This tutorial will describe application hosting on AWS lightsail Ubuntu instance
         `$ sudo ufw status verbose` _Check Status_
     - Set Up SSH Keys: [How To Set Up SSH Keys on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-1604)
         - Create the RSA Key Pair (usually your computer): 
-        `ssh-keygen`
+        `$ ssh-keygen`
+        `$ ssh-copy-id grader@18.184.238.72`
+        Try logging into the AWS instance:
+        `$ ssh grader@18.184.238.72`
+        If all set correctly and were able to login, we can change the line `PasswordAuthentication yes` in `/etc/ssh/sshd_config` to `PasswordAuthentication no`
         
         
         
