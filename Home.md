@@ -17,11 +17,10 @@ This tutorial will describe application hosting on AWS lightsail Ubuntu instance
     - Create Amazon AWS account: [Amazon AWS Lightsail account](https://portal.aws.amazon.com/) with [Ubuntu linux based instance](https://lightsail.aws.amazon.com/ls/docs/en/articles/getting-started-with-amazon-lightsail). 
     - Create new instance
     - Select instance image (Platform: Linux/Unix, Blueprint: OS only, Ubuntu)
-    - Name your instance > Create
+    - Name your instance > **Create**
     - Create Static IP for your instance (in Networking Menu)
-    - Name your static IP > Create
+    - Name your static IP > **Create** (note your static IP, example: 18.184.238.72)
     - Configure port:
-
 
         | Application   | Protocol      | Port Range  |
         | ------------- |---------------| ------------|
@@ -30,8 +29,11 @@ This tutorial will describe application hosting on AWS lightsail Ubuntu instance
         | CUSTOM        | TCP           | 123         |
         | CUSTOM        | TCP           | 2200        |
 
+     - Find your DNS address via [reverse IP lookup](https://mxtoolbox.com), Example: ec2-18-184-238-72.eu-central-1.compute.amazonaws.com
 
 
+- Update Amazon AWS 
+     - Connect to your AWS instance via browser in AWS instance **CONNECT** menu (Connect using SSH).
 
 
 
