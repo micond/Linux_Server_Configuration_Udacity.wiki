@@ -12,9 +12,38 @@ This tutorial will describe application hosting on AWS lightsail Ubuntu instance
 
 #### Installation instructions:
 
-- Create Amazon AWS account: [Amazon AWS Lightsail account](https://portal.aws.amazon.com/) with [Ubuntu linux based instance](https://lightsail.aws.amazon.com/ls/docs/en/articles/getting-started-with-amazon-lightsail). 
-- Create new instance
-![Create Instance](https://github.com/micond/Linux_Server_Configuration_Udacity/blob/master/pics/create%20instance.png)
+- Amazon AWS 
+
+    - Create Amazon AWS account: [Amazon AWS Lightsail account](https://portal.aws.amazon.com/) with [Ubuntu linux based instance](https://lightsail.aws.amazon.com/ls/docs/en/articles/getting-started-with-amazon-lightsail). 
+    - Create new instance
+    - Select instance image (Platform: Linux/Unix, Blueprint: OS only, Ubuntu)
+    - Name your instance > Create
+    - Create Static IP for your instance (in Networking Menu)
+    - Name your static IP > Create
+    - Configure port:
+
+
+        | Application   | Protocol      | Port Range  |
+        | ------------- |---------------| ------------|
+        | SSH           | TCP           | 22          |
+        | HTTP          | TCP           | 80          |
+        | CUSTOM        | TCP           | 123         |
+        | CUSTOM        | TCP           | 2200        |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
